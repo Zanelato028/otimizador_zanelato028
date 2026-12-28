@@ -1,6 +1,6 @@
 {
-  "version": "0.22",
+  "version": "0.23",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Correcao de abertura, perfil por jogo, pastas pesadas, backup saves, ping servidores, Windows.old, Teclas de Filtragem.",
-  "sha256": "3d665b9fc1f6f35bc7bd4ee751baf11581ff847037530aecad90213888136d17"
+  "notes": "Perfis sem mudar tema/wallpaper, efeito vidro e animacoes no Extreme, gravadores sem otimizacao.",
+  "sha256": "3b80d30e505ac32c08315639972fb357d363f7b5c2dffd9b73ea360b30fe710f"
 }
