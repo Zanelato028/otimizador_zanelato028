@@ -1,6 +1,6 @@
 {
-  "version": "0.21",
+  "version": "0.22",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Correcao da caixa de confirmacao (erro ao atualizar) + tudo da v0.20: Extreme dentro do Avancado, FPS real no HUD, perfis, benchmark 0-100, Sistema facil, feedback e cupom TDZ.",
-  "sha256": "c24dfeb32ebcc4384488437f26ab32c417ebfeaccb9228a645cff929cc5e5e70"
+  "notes": "Correcao de abertura, perfil por jogo, pastas pesadas, backup saves, ping servidores, Windows.old, Teclas de Filtragem.",
+  "sha256": "3d665b9fc1f6f35bc7bd4ee751baf11581ff847037530aecad90213888136d17"
 }
