@@ -1,6 +1,6 @@
 {
-  "version": "0.20",
+  "version": "0.21",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Extreme dentro do Avancado, FPS real no HUD, perfis Trabalho/Jogo/Live/Economia, benchmark 0-100, antes/depois, Sistema facil, feedback, cupom TDZ e mais.",
-  "sha256": "0b870166e525ea150a7e950381890649626d6157e570f0667eb0b78a2f82fe95"
+  "notes": "Correcao da caixa de confirmacao (erro ao atualizar) + tudo da v0.20: Extreme dentro do Avancado, FPS real no HUD, perfis, benchmark 0-100, Sistema facil, feedback e cupom TDZ.",
+  "sha256": "c24dfeb32ebcc4384488437f26ab32c417ebfeaccb9228a645cff929cc5e5e70"
 }
