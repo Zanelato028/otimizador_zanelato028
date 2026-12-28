@@ -1,6 +1,6 @@
 {
-  "version": "0.11",
+  "version": "0.12",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Novas chaves PRO e ajustes internos. Atualiza pelo botao, sem baixar na mao.",
-  "sha256": "da46ae8cc083aa7f2d42c85ed5e116f2701eba35732de6ae4b1cfc96dc5f277e"
+  "notes": "Correcao: atualizador fura o cache e botao da barra lateral ajustado.",
+  "sha256": "39c6c2b28d9a36d3df8fa2b2dd0ea7b5d917ebfc729cff55b5ec7944c8a20394"
 }
