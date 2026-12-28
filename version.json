@@ -1,6 +1,6 @@
 {
-  "version": "0.12",
+  "version": "0.13",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Correcao: atualizador fura o cache e botao da barra lateral ajustado.",
-  "sha256": "39c6c2b28d9a36d3df8fa2b2dd0ea7b5d917ebfc729cff55b5ec7944c8a20394"
+  "notes": "Energia facilitada, novas abas Jogos e FPS, Rede e Ping, Sistema, e niveis Gratis/Avancado/Extreme.",
+  "sha256": "8aa0a8baefe2b8296608567b76162ed6dd67c8bce8a5caa6c01aea98d2d5a3b3"
 }
