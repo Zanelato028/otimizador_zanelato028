@@ -1,6 +1,6 @@
 {
-  "version": "0.17",
+  "version": "0.19",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Correcao: caixas de confirmacao (atualizacao e outras) nao quebram mais e a atualizacao nao deixa arquivo .old ao lado do exe.",
-  "sha256": "54716b78c82d4b83329d383e6a93547279eea9c14ed8da4018c10d584ec6acad"
+  "notes": "Correcao: app abre normalmente (timer de atualizacao e animacao das abas), aviso de erro se algo falhar.",
+  "sha256": "3daefb1783b7e75e8228748f1a142ad7bef2ac8b7ec34b4952a1902bdcf3e2aa"
 }
