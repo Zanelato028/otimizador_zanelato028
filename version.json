@@ -1,6 +1,6 @@
 {
-  "version": "0.23",
+  "version": "0.24",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Perfis sem mudar tema/wallpaper, efeito vidro e animacoes no Extreme, gravadores sem otimizacao.",
-  "sha256": "3b80d30e505ac32c08315639972fb357d363f7b5c2dffd9b73ea360b30fe710f"
+  "notes": "Correcao critica: app nao abria na v0.23 (erro de sintaxe). Vidro/animacoes, perfis sem tema, gravadores sem otimizacao.",
+  "sha256": "0588b3874bebc12244c2c784ead02485c7e945b36fa8ecd07f319fc5789bbcea"
 }
