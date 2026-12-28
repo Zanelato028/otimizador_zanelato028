@@ -1,6 +1,6 @@
 {
-  "version": "0.15",
+  "version": "0.16",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Chaves de parceiro agora Extreme mensal.",
-  "sha256": "e2abdea9e3444e24fbff95972434beca8a6af851fe2cec2aec7bf99162474c57"
+  "notes": "HUD configuravel, Sistema rebalanceada, controlador de IAs do Windows, desinstalador de programas, gravadores, drivers, limpeza agendada, bandeja, remover app e anti-lag na abertura/troca de aba.",
+  "sha256": "9f6fd2fe05b3587f828515a41c186647cec1a8dcf7d1ee2fce07d0ee88484638"
 }
