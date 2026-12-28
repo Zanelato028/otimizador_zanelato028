@@ -1,6 +1,6 @@
 {
-  "version": "0.14",
+  "version": "0.15",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "Visual novo, aba Inicio, planos Gratis/Avancado/Extreme com semanal/mensal/anual/vitalicio e cupons de desconto.",
-  "sha256": "3333f7d8bc1552ed6e456dae60afe9157e55c86924cc5105dcc77cda301d3619"
+  "notes": "Chaves de parceiro agora Extreme mensal.",
+  "sha256": "8572d76d45e570218978273f20d0424a71b6034c064f6eacf78758f0f83e235b"
 }
