@@ -1,6 +1,6 @@
 {
-  "version": "0.16",
+  "version": "0.17",
   "url": "https://raw.githubusercontent.com/Zanelato028/otimizador_zanelato028/main/ZanelatoOptimize.exe.b64",
-  "notes": "HUD configuravel, Sistema rebalanceada, controlador de IAs do Windows, desinstalador de programas, gravadores, drivers, limpeza agendada, bandeja, remover app e anti-lag na abertura/troca de aba.",
-  "sha256": "9f6fd2fe05b3587f828515a41c186647cec1a8dcf7d1ee2fce07d0ee88484638"
+  "notes": "Correcao: caixas de confirmacao (atualizacao e outras) nao quebram mais e a atualizacao nao deixa arquivo .old ao lado do exe.",
+  "sha256": "54716b78c82d4b83329d383e6a93547279eea9c14ed8da4018c10d584ec6acad"
 }
